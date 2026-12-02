@@ -1,7 +1,8 @@
 {
   "name": "store-leads-mcp",
   "version": "1.0.0",
-  "description": "MCP server for enriching online store domains with tech stacks, pixels, social links, and MX-verified contacts via Apify.",
+  "mcpName": "io.github.jvondev/store-leads-mcp",
+  "description": "MCP server for store tech stacks, pixels, social links, and MX-verified contacts via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {

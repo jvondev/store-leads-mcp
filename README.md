@@ -1,6 +1,6 @@
 # store-leads-mcp
 
-MCP server for enriching online store domains with tech stacks, pixels, social links, and MX-verified contacts via Apify.
+MCP server for store tech stacks, pixels, social links, and MX-verified contacts via Apify.
 
 - Actor page & pricing: [jvon/store-leads-enricher](https://apify.com/jvon/store-leads-enricher)
 - Transport: Apify Standby HTTP with async run fallback

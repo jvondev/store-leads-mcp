@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/store-leads-mcp",
+  "title": "E-Commerce Store Leads & Tech Enricher: Emails, Apps & Pixels",
+  "description": "MCP server for store tech stacks, pixels, social links, and MX-verified contacts via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/store-leads-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "store-leads-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--store-leads-enricher.apify.actor/mcp"
+    }
+  ]
+}
